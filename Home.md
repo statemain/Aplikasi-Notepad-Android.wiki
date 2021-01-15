@@ -1,4 +1,4 @@
-# This documentation for User manual Native API or Client Apps
+# Documentation for Native API & Apps
 
 This wiki is for your user manual access, enjoy it!
 <br>
