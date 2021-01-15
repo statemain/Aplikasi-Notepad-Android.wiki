@@ -1,4 +1,4 @@
-# Welcome to the notepadinhand wiki!
+# This documentation for User manual Native API or Client Apps
 
 This wiki is for your user manual access, enjoy it!
 <br>
