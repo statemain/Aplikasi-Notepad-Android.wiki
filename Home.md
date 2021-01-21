@@ -1,4 +1,4 @@
-# Documentation for Native API & Apps
+# Documentation for Native API & Note Apps
 
 This wiki is for your user manual access, enjoy it!
 <br>
