@@ -34,4 +34,15 @@ Dan berikut tampilan dalam Web Browser kita<br><br>
 <img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Screenshot%20from%202021-01-21%2021-11-07.png"/>
 <br><br>
 
+### Tahapan Kedua : Mengakses phpMyAdmin
+Untuk dapat mengakses phpMyAdmin kita juga perlu mengaktifkan terlebih dahulu service MySQL Server pada paket web server kita, jika sudah kemudian kita cukup mengaksesnya dengan menggunakan http://ip-address/phpmyadmin/ dan akses melalui web browser seperti tampak berikut<br><br>
+
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Screenshot%20from%202021-01-21%2021-34-27.png"/>
+<br><br>
+
+Ketik dulu ip beserta akses terhadap phpmyadminnya seperti gambar diatas, dan akan tampak halaman web phpmyadmin login seperti berikut,<br><br>
+
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Screenshot%20from%202021-01-21%2021-34-49.png"/>
+<br><br>
+
 Pada tulisan ini kita cukup, selanjutnya bisa dilihat list tulisan yang dibutuhkan. Sampai jumpa
