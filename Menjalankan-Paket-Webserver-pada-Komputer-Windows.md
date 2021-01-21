@@ -9,7 +9,7 @@ Pada tahapan ini kita akan menjalankan XAMPP Control Panel, pertama kita perlu m
 Kemudian jika sudah muncul kotak dialog dari program XAMPP seperti gambar dibawah ini, untuk mengaktifkan Webserver beserta MySQL bisa dijalankan seperti tampak pada step berikutnya
 
 ### Mengaktifkan Service Apache2 dan MySQL pada XAMPP serta Mengakses Webserver, phpMyAdmin, dan Profile dari PHP Information yang sudah terinstall di komputer kita
-
+<br>
 <img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/5.PNG"/>
 <br><br>
 
