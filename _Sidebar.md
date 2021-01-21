@@ -1,1 +1,1 @@
-* Cara Mengakses Web Server Komputer & phpMyAdmin
+* [Cara Mengakses Web Server Komputer & phpMyAdmin](https://github.com/eljitech/notepadinhand/wiki/Cara-Mengakses-Web-Server-Komputer-&-phpMyAdmin)
