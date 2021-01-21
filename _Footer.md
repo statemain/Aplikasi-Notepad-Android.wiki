@@ -1,0 +1,1 @@
+Copyright © Asep Septiadi, S.Kom. All right reserved.
