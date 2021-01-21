@@ -45,4 +45,9 @@ Ketik dulu ip beserta akses terhadap phpmyadminnya seperti gambar diatas, dan ak
 <img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Screenshot%20from%202021-01-21%2021-34-49.png"/>
 <br><br>
 
+Dan berikut jika tanpa login user<br><br>
+
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Screenshot%20from%202021-01-21%2021-37-37.png"/>
+<br><br>
+
 Pada tulisan ini kita cukup, selanjutnya bisa dilihat list tulisan yang dibutuhkan. Sampai jumpa
