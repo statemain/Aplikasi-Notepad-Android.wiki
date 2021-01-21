@@ -1,1 +1,2 @@
 * [Cara Mengakses Web Server Komputer & phpMyAdmin](https://github.com/eljitech/notepadinhand/wiki/Cara-Mengakses-Web-Server-Komputer-&-phpMyAdmin)
+* [Menjalankan Paket Webserver pada Komputer Windows](https://github.com/eljitech/notepadinhand/wiki/Menjalankan-Paket-Webserver-pada-Komputer-Windows)
