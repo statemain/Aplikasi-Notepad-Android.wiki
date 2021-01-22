@@ -11,7 +11,7 @@ Atau bisa dengan `IP` pada komputer kita, pastikan sudah terhubung dengan intern
 <img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/1.PNG"/>
 <br><br>
 
-Atau bisa juga dengan menekan tombol Windows + R dan berikut tampilannya dan kemudian ketikkan CMD, dan akan tampil seperti berikut<br><br>
+Atau bisa juga dengan menekan tombol `Windows + R` dan berikut tampilannya dan kemudian ketikkan `CMD`, dan akan tampil seperti berikut<br><br>
 
 <img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/2.PNG"/>
 <br><br>
@@ -19,12 +19,12 @@ Atau bisa juga dengan menekan tombol Windows + R dan berikut tampilannya dan kem
 <img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/3.PNG"/>
 <br><br>
 
-Jika sudah kemudian ketikkan ip yang sudah kita lihat tersebut ke Web Browser seperti gambar diatas, dan ini untuk linux<br><br>
+Jika sudah kemudian ketikkan ip yang sudah kita lihat tersebut ke `Web Browser` seperti gambar diatas, dan ini untuk linux<br><br>
 
 <img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Screenshot%20from%202021-01-21%2021-18-19.png"/>
 <br><br>
 
-Jika sudah tampak perhatian di OS Windows terdapat `IPv4 Address`, Nomor IP tersebut lah komputer kita sekarang, untuk di linux disini kita dapat melihatnya di bagian enps3s0 terdapat pada bagian `inet` dan berikut tampilannya<br><br>
+Jika sudah tampak perhatian di OS `Windows` terdapat `IPv4 Address`, Nomor IP tersebut lah komputer kita sekarang, untuk di `linux` disini kita dapat melihatnya di bagian `enps3s0` terdapat pada bagian `inet` dan berikut tampilannya<br><br>
 
 <img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Screenshot%20from%202021-01-21%2021-18-19.png"/>
 <br><br>
@@ -35,7 +35,7 @@ Dan berikut tampilan dalam Web Browser kita<br><br>
 <br><br>
 
 ### Tahapan Kedua : Mengakses phpMyAdmin
-Untuk dapat mengakses phpMyAdmin kita juga perlu mengaktifkan terlebih dahulu service MySQL Server pada paket web server kita, jika sudah kemudian kita cukup mengaksesnya dengan menggunakan http://ip-address/phpmyadmin/ dan akses melalui web browser seperti tampak berikut<br><br>
+Untuk dapat mengakses `phpMyAdmin` kita juga perlu mengaktifkan terlebih dahulu service `MySQL Server` pada paket web server kita, jika sudah kemudian kita cukup mengaksesnya dengan menggunakan `http://ip-address/phpmyadmin/` dan akses melalui web browser seperti tampak berikut<br><br>
 
 <img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Screenshot%20from%202021-01-21%2021-34-27.png"/>
 <br><br>
