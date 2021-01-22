@@ -48,5 +48,35 @@ Klik tombol connect pada bagian bawah jika konfigurasi dirasa sudah disesuaikan 
 
 Gambar diatas sudah menunjukan bahwa kita sudah berhasil terhubung dengan MySQL server
 
-
 ### Melakukan Quering pada VS Code kita untuk akses MySQL dari Client
+Jika sudah terhubung dengan MySQL Server kita sudah bisa membangun database dengan menggunakan Query di Visual Studio Code kita, namun bagaimana cara menggunakannya. Berikut tahapannya<br><br>
+
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Screenshot%20from%202021-01-22%2010-37-52.png"/>
+<br><br>
+
+Klik tanda + pada bagian Server seperti ditunjukan gambar diatas, kemudian akan muncul kotak dialog seperti berikut<br><br>
+
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Screenshot%20from%202021-01-22%2010-40-36.png"/>
+<br><br>
+
+Pada kotak dialog tersebut ketikkan nama database, disini untuk nama tidak diperkenankan berawalkan simbol, nomor ataupun mengandung space, misal disini seperti `db_name` jika sudah klik `Enter`<br><br>
+
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Screenshot%20from%202021-01-22%2010-41-49.png"/>
+<br><br>
+
+Pastikan muncul informasi untuk pembuatan database sudah berhasil. Kemudian untuk selanjutnya apabila kita ingin menjalankan query kita bisa mengklik icon file seperti gambar dibawah ini<br><br>
+
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Screenshot%20from%202021-01-22%2010-45-59.png"/>
+<br><br>
+
+Jika sudah maka akan muncul tampak tab baru dengan nama file sql, kemudian pastikan `db_name` (atau database yang kita pilih) sudah dalam posisi `Active`<br><br>
+
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Screenshot%20from%202021-01-22%2010-50-04.png"/>
+<br><br>
+
+Untuk menjalankan Query kita harus mengetikkan terlebih dahulu seperti gambar diatas, kemudian blok query yang ingin kita execute, selanjutnya kita klik icon Run pada gambar yang ditunjukan oleh panah putih diatas. Dan berikut merupakan demo untuk membuat table dengan query dan menjalankannya<br><br>
+
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/wiki/webserver/Peek%202021-01-22%2010-51.gif"/>
+<br><br>
+
+Pada tulisan ini kita cukup, selanjutnya bisa dilihat list tulisan yang dibutuhkan. Sampai jumpa
