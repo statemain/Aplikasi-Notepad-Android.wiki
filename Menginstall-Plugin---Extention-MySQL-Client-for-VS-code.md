@@ -1,4 +1,4 @@
-<!-- Update tulisan 22 Jan 2021 -->
+`Update tulisan 22 Jan 2021`
 
 Hi, Devs kali ini kita kaan menginstallkan ekstension / plugin untuk MySQL Server database kita agar bisa / dapat diakses menggunakan Visual Studio Code kita, berikut pembahasannya
 
