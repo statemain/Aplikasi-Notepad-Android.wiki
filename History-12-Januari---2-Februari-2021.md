@@ -91,18 +91,3 @@ Result bisa lihat dibawah ini, semua task problem sudah clear dan solve. Silahka
 ##### Update List filtering berdasarkan Category dan Username akses 
 
 <a href="https://github.com/eljitech/notepadinhand/blob/edc3cb428fd7d24e4ed3393f1f54ee2c91db4eaa/module/list_notes.php">Akses kode disini</a>
-
-# PH1 8 s/d 12 Februari 2021 : Pelaksanaan Penilaian Harian 1
-Update project sampai pada step PH1 ini yakni sampai pertemuan terakhir yakni tanggal 2 Februari 2021
-
-### Rilis Update : Bisa di download di link berikut
-* <a href="https://github.com/eljitech/notepadinhand/releases/tag/150121.2">Pertemuan Terakhir 15 Januari 2021</a> : Update project Native API sudah dapat menampilkan output dari request yang diminta oleh client melalui Postman app. (<i>Unstable</i>)
-
-* <a href="https://github.com/eljitech/notepadinhand/releases/tag/190121.2">Stable Rilis Backend Aplikasi Notes</a> : Ready for develop with client apps. (<b>Stable Now, Download and install in your local server</b>)
-
-### Documentation
-* <a href="https://github.com/eljitech/notepadinhand/wiki">Akses Dokumentasi Native API</a> <b>Available</b>
-* Dokumentasi Develop & Deployment Apps Android / Website <b>Unavailable</b>
-
-### Remote Status
-* This repo is collab with dir.ectsense account
