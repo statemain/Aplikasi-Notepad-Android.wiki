@@ -1,0 +1,23 @@
+# History 22 Februari 2021 s/d PTS
+
+### 22 Februari 2021 : Libur akibat banjir
+
+### 23 Februari 2021 : Next bahasan after PH1
+* Membangun project aplikasi di Android Studio IDE0  e/'[p
+
+### 24 Februari 2021 : Started Aplikasi Android
+* Buat Design UI seperti di tampilan seperti pada link berikut ini : https://www.figma.com/file/21ZR3Cywl0MYFxph5dcfgA/UI-Aplikasi-Notes?node-id=0%3A1
+* Buat Flowchart shema dari Login dan Register seperti pada schema pada link ini : https://whimsical.com/scetch-designing-5Nvfp211DB62e1fkP8Rsuo (Password Akses : XRPL-DESIGN)
+
+#### Design Flowmap
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/capture/Screenshot%20from%202021-02-25%2017-38-32.png"/>
+
+#### Design UI Apps
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/capture/Screenshot%20from%202021-02-25%2017-40-23.png"/>
+
+### 25 Februari 2021 : Integrasi Activity Welcome
+* Membuat Layout Welcome dan design Style View
+
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/capture/Peek%202021-02-25%2018-08.gif"/>
+
+Seperti biasa report di kirim ke email, namun karena email sebelumnya error, silahkan kirim ke email : septiyadi.imail@gmail.com
