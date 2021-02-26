@@ -3,7 +3,7 @@
 ### 22 Februari 2021 : Libur akibat banjir
 
 ### 23 Februari 2021 : Next bahasan after PH1
-* Membangun project aplikasi di Android Studio IDE0  e/'[p
+* Membangun project aplikasi di Android Studio IDE
 
 ### 24 Februari 2021 : Started Aplikasi Android
 * Buat Design UI seperti di tampilan seperti pada link berikut ini : https://www.figma.com/file/21ZR3Cywl0MYFxph5dcfgA/UI-Aplikasi-Notes?node-id=0%3A1
@@ -19,5 +19,14 @@
 * Membuat Layout Welcome dan design Style View
 
 <img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/capture/Peek%202021-02-25%2018-08.gif"/>
+
+### 26 Februari 2021 : Integrasi Activity Login & Memberikan Action Intent pada Button Login di Activity Welcome
+* Update Struktur Layout Activity Login 
+
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/capture/Screenshot%20from%202021-02-26%2008-55-11.png"/>
+
+* Implementasi UI Login dan Intent
+
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/capture/Peek%202021-02-26%2008-51.gif"/>
 
 Seperti biasa report di kirim ke email, namun karena email sebelumnya error, silahkan kirim ke email : septiyadi.imail@gmail.com
