@@ -29,4 +29,10 @@
 
 <img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/capture/Peek%202021-02-26%2008-51.gif"/>
 
+### 01 Maret 2021 : Update project, Add register Activity & Implementation API Register and save to Database
+* Membuat Activity Register
+* Implementasi Register API kedalam Aplikasi Android
+
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/capture/Peek%202021-03-01%2014-30.gif"/>
+
 Seperti biasa report di kirim ke email, namun karena email sebelumnya error, silahkan kirim ke email : septiyadi.imail@gmail.com
