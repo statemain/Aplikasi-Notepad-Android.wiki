@@ -35,4 +35,11 @@
 
 <img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/capture/Peek%202021-03-01%2014-30.gif"/>
 
+### 03 Maret 2021 : Mentoring & Penjelasan Konsep Materi-materi sebelumnya
+
+### 04 Maret 2021 : Add module Login (Implementation Intent Bundle)
+* Implementasi Module Login
+* Implementasi Intent Bundle dari Register ke Login, Welcome bisa akses Register dan Login (dengan Handling), Login ke Dashboard
+* Authentikasi Login masih belum bisa 
+
 Seperti biasa report di kirim ke email, namun karena email sebelumnya error, silahkan kirim ke email : septiyadi.imail@gmail.com
