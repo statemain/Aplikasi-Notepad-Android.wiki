@@ -42,4 +42,13 @@
 * Implementasi Intent Bundle dari Register ke Login, Welcome bisa akses Register dan Login (dengan Handling), Login ke Dashboard
 * Authentikasi Login masih belum bisa 
 
+<img src="https://github.com/eljitech/notepadinhand/blob/master/pictures/capture/Peek%202021-03-05%2007-30.gif"/>
+
+Issue
+- Ketika langsung login disini belum ada handling di API untuk mencari data user dulu ke server, jadi disini kita akan mencoba mengimpelementasikan pencarian data username dan password dulu, baru setelah dapat hash dan level akan ditarik untuk menjadi parameter login, jika berhasil maka akan langsung mengakses dashbarod sebaliknya gagal.
+
+Issue ini akan kita selesaikan di minggu depan, sekaligus implementasi APInya
+
+Jum'at, Sabtu & Minggu Silahkan selesaikan submission sampai tahapan ini. Sourcecode sudah tersedia di repository ini, silahkan di cek. Jika ada yang mau ditanyakan langsung japri
+
 Seperti biasa report di kirim ke email, namun karena email sebelumnya error, silahkan kirim ke email : septiyadi.imail@gmail.com
